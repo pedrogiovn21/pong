@@ -1,0 +1,58 @@
+// 🎨 Variáveis
+$bg: #0d1117;
+$accent: #00d4ff;
+$panel: #161b22;
+$text: #e6edf3;
+
+// 🔧 Mixins
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// 🔲 Estilos principais
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: $bg;
+  font-family: "Segoe UI", sans-serif;
+  color: $text;
+  @include flex-center;
+  flex-direction: column;
+}
+
+h1 {
+  color: $accent;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+canvas {
+  background: $panel;
+  border: 2px solid $accent;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba($accent, 0.2);
+}
+
+.controls {
+  margin-top: 12px;
+  button {
+    background: $accent;
+    border: none;
+    color: $bg;
+    padding: 8px 14px;
+    font-weight: bold;
+    border-radius: 8px;
+    margin: 0 4px;
+    cursor: pointer;
+    transition: 0.2s;
+    &:hover {
+      background: lighten($accent, 10%);
+    }
+  }
+}

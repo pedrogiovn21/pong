@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: #0d1117;
+  font-family: "Segoe UI", sans-serif;
+  color: #e6edf3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+h1 {
+  color: #00d4ff;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+canvas {
+  background: #161b22;
+  border: 2px solid #00d4ff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
+}
+
+.controls {
+  margin-top: 12px;
+}
+.controls button {
+  background: #00d4ff;
+  border: none;
+  color: #0d1117;
+  padding: 8px 14px;
+  font-weight: bold;
+  border-radius: 8px;
+  margin: 0 4px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.controls button:hover {
+  background: rgb(51, 220.6, 255);
+}
+
+/*# sourceMappingURL=style.css.map */
